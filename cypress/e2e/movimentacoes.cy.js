@@ -7,14 +7,14 @@ describe('MOVIMENTAÇÕES', () => {
     cy.visit('/movimentacao')
   })
 
-  it('Valor válido', () => {
+  it('Deve cadastrar uma movimentação com valor inteiro com sucesso', () => {
 
     movimentacoesPage.preencherFormulario('100')
     movimentacoesPage.salvar()
 
   })
 
-  it('Valor com vírgula', () => {
+  it('Deve exibir mensagem de erro ao inserir valor com vírgula', () => {
 
     movimentacoesPage.preencherFormulario('100,50')
     movimentacoesPage.salvar()
